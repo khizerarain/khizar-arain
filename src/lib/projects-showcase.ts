@@ -38,6 +38,26 @@ const repo = (name: string) =>
 
 export const showcaseProjects: ShowcaseProject[] = [
   {
+    slug: "connect",
+    name: "CONNECT",
+    tag: "AI feed cleaner for LinkedIn and X",
+    summary:
+      "Chrome extension that hides AI-sounding posts on LinkedIn and X — private, on-device, and learnable.",
+    category: "AI",
+    status: "Open Source",
+    detail:
+      "Chrome extension that spots posts on LinkedIn and X that read like AI-generated text and hides them. Scoring, hide/blur, feedback learning, and lifetime counts all run in the browser — no feed data leaves the machine.",
+    repoUrl: repo("connect"),
+    features: [
+      "AI-writing pattern scoring with a sensitivity slider",
+      "hide or blur flagged posts with Show anyway",
+      "per-tab and all-time hide counts",
+      "on-device feedback learning",
+      "no network requests or remote models",
+    ],
+    stack: ["TypeScript", "Chrome Extension", "Vitest"],
+  },
+  {
     slug: "mnemo",
     name: "MNEMO",
     tag: "AI-powered learning platform",

@@ -54,7 +54,7 @@ export const linkedinUrl: string | null = null;
  * `value` is the number animated to; `suffix` is appended verbatim.
  */
 export const stats = [
-  { value: 8, suffix: "+", label: "projects & tools shipped" },
+  { value: 9, suffix: "+", label: "projects & tools shipped" },
   { value: 4, suffix: "", label: "CLI tools published on PyPI" },
   { value: 600, suffix: "+", label: "PyPI package downloads" },
   { value: 3, suffix: "+", label: "years building production web apps" },
@@ -130,6 +130,14 @@ export const services = [
  * homepage-specific one-liners so the case study copy can evolve on its own.
  */
 export const featuredWork = [
+  {
+    slug: "connect",
+    name: "CONNECT",
+    tag: "Developer Tools",
+    pitch:
+      "Chrome extension that hides AI-sounding posts on LinkedIn and X — private and on-device.",
+    meta: "TypeScript · Chrome Extension",
+  },
   {
     slug: "sentinel",
     name: "SENTINEL",

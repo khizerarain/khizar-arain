@@ -38,6 +38,26 @@ const repo = (name: string) =>
 
 export const showcaseProjects: ShowcaseProject[] = [
   {
+    slug: "remove",
+    name: "REMOVE",
+    tag: "Click-to-hide page cleaner",
+    summary:
+      "Chrome extension that lets you click any annoying piece of a page and keeps it gone on every visit.",
+    category: "Brand",
+    status: "Open Source",
+    detail:
+      "Chrome extension for deleting popups, sticky banners, sidebars, and cookie bars by clicking them. Builds a per-site rule, re-hides on the next visit, and stores everything in Chrome sync — no filter lists and no remote server.",
+    repoUrl: repo("remove"),
+    features: [
+      "click-to-remove picker with Alt+Shift+X",
+      "per-site sticky rules that survive reloads",
+      "restore, re-pick, and per-site toggle",
+      "options page with JSON export/import",
+      "Chrome sync only — no phone-home",
+    ],
+    stack: ["JavaScript", "Chrome Extension", "CSS", "HTML"],
+  },
+  {
     slug: "connect",
     name: "CONNECT",
     tag: "AI feed cleaner for LinkedIn and X",

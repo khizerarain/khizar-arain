@@ -54,7 +54,7 @@ export const linkedinUrl: string | null = null;
  * `value` is the number animated to; `suffix` is appended verbatim.
  */
 export const stats = [
-  { value: 9, suffix: "+", label: "projects & tools shipped" },
+  { value: 10, suffix: "+", label: "projects & tools shipped" },
   { value: 4, suffix: "", label: "CLI tools published on PyPI" },
   { value: 600, suffix: "+", label: "PyPI package downloads" },
   { value: 3, suffix: "+", label: "years building production web apps" },
@@ -130,6 +130,14 @@ export const services = [
  * homepage-specific one-liners so the case study copy can evolve on its own.
  */
 export const featuredWork = [
+  {
+    slug: "remove",
+    name: "REMOVE",
+    tag: "Developer Tools",
+    pitch:
+      "Chrome extension that lets you click any annoying piece of a page — and keeps it gone.",
+    meta: "JavaScript · Chrome Extension",
+  },
   {
     slug: "connect",
     name: "CONNECT",
